@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+
+config/name="Living Dog"
+config/version="1.0.0"
+run/main_scene="res://demo/demo.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://icon.png"
+boot_splash/bg_color=Color(0.75, 0.91, 0.84, 1)
+boot_splash/show_image=false
+
+[display]
+
+window/size/viewport_width=800
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
