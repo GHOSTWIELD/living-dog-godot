@@ -35,4 +35,6 @@ Run the project to see the demo. Made and tested with Godot 4.6.
 ## Need more?
 The [Virtual Pet Starter Kit](https://ghostwield.itch.io/virtual-pet-starter-kit) (paid) adds 6 breeds, 8 poses, walking, tricks, outfits, five needs and saving.
 
+Do you code with a dog? We also make [laptop stickers](https://ghostwield-shop.fourthwall.com/?utm_source=github&utm_medium=readme&utm_campaign=stickers_jan27).
+
 Made with the help of AI tools.
